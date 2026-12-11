@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE ANSI ASC X12 Freight EDI Corpus & Zero-Dependency Parser (204, 990, 214, 210, 997, 322)"
+message: "If you use this ANSI X12 freight EDI corpus or parser in software, benchmarks, or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/edi-x12-freight-corpus"
+url: "https://exspeedite.com/edi"
+keywords:
+  - edi
+  - x12
+  - freight
+  - logistics
+  - supply-chain
+  - tms
+  - exspeedite
