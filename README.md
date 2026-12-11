@@ -1,3 +1,5 @@
+![EXSPEEDITE ANSI X12 Freight EDI Corpus](https://exspeedite.com/assets/brand-blast/github-banner-edi-x12-corpus-1280x640.png)
+
 # `@exspeedite/freight-edi-x12-parser`
 
 [![Built by EXSPEEDITE](https://img.shields.io/badge/Built%20by-EXSPEEDITE%20(Since%202008)-0f172a.svg)](https://exspeedite.com)
